@@ -1,0 +1,35 @@
+@font-face{font-family:BokTitle;src:url(font/title.woff2) format("woff2");font-display:swap}
+@font-face{font-family:BokBody;src:url(font/body.woff2) format("woff2");font-display:swap}
+:root{--cream:#FBF3E6;--ink:#2E2B33;--blue:#86ACD6;--pale:#DCE8F5;--red:#B8282F}
+*{box-sizing:border-box;margin:0}
+body{background:var(--cream);color:var(--ink);font:19px/1.65 BokBody,"Apple SD Gothic Neo",sans-serif;word-break:keep-all}
+h1,h2,dt,.name,.store{font-family:BokTitle,"Apple SD Gothic Neo",sans-serif;font-weight:400;line-height:1.1}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible,.strip:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+.hero{max-width:1120px;margin:auto;padding:40px 24px 24px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:16px}
+.name{color:var(--red);font-size:34px}
+h1{font-size:clamp(56px,8vw,96px);margin:10px 0 18px}
+.lead{font-size:21px}
+.store{display:inline-block;margin-top:28px;padding:15px 34px 17px;border-radius:99px;background:var(--ink);color:#fff;font-size:31px;text-decoration:none}
+.store:hover{background:var(--red)}
+.note{margin-top:10px;font-size:16px}
+.dog{width:100%;height:auto;display:block;-webkit-mask:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent),linear-gradient(transparent,#000 5%,#000 92%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent),linear-gradient(transparent,#000 5%,#000 92%,transparent);mask-composite:intersect}
+h2{font-size:52px}
+.shots{background:var(--pale);padding:56px 0 60px}
+.shots h2,.menu,footer{padding-left:max(24px,calc((100vw - 1072px)/2));padding-right:max(24px,calc((100vw - 1072px)/2))}
+.strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x proximity;margin-top:24px;padding:4px max(24px,calc((100vw - 1072px)/2)) 18px;scroll-padding-left:max(24px,calc((100vw - 1072px)/2))}
+.strip img{flex:none;width:min(66vw,270px);height:auto;border-radius:26px;scroll-snap-align:start}
+.menu{padding-top:64px;padding-bottom:64px}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin-top:20px}
+dl div{padding:20px 0;border-bottom:2px dashed rgba(46,43,51,.22)}
+dt{font-size:36px;color:var(--red)}
+.fun{margin-top:30px;font-size:17px}
+footer{background:var(--ink);color:#fff;padding-top:48px;padding-bottom:48px}
+footer h2{font-size:40px;margin-bottom:12px}
+.copy{margin-top:20px;font-size:16px;opacity:.75}
+@media(max-width:760px){
+  .hero{grid-template-columns:1fr;padding-top:32px;text-align:center}
+  .dog{max-width:400px;margin:auto}
+  dl{grid-template-columns:1fr}
+  h2{font-size:44px}
+}
